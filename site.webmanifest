@@ -1,0 +1,13 @@
+{
+  "name": "LuxDomus",
+  "short_name": "LuxDomus",
+  "description": "Tecnologia para cada obra.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#001425",
+  "theme_color": "#001425",
+  "icons": [
+    { "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

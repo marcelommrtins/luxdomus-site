@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none" stroke="#4a76a3" stroke-width="1" stroke-linecap="round">
+  <!-- Paredes externas (traço duplo) -->
+  <rect x="90" y="90" width="1020" height="620"/>
+  <rect x="100" y="100" width="1000" height="600"/>
+  <!-- Paredes internas -->
+  <path d="M420 100V330M430 100V330M420 430V700M430 430V700"/>
+  <path d="M100 400H260M100 410H260M330 400H420M330 410H420"/>
+  <path d="M430 360H700M430 370H700M780 360H1100M780 370H1100"/>
+  <path d="M760 100V250M770 100V250M760 330V360M770 330V360"/>
+  <!-- Portas (folha + arco) -->
+  <path d="M420 330L350 330M350 330A70 70 0 0 1 420 400"/>
+  <path d="M260 410V480M260 480A70 70 0 0 0 330 410"/>
+  <path d="M700 370L700 440M700 440A70 70 0 0 0 770 370"/>
+  <path d="M770 250L840 250M840 250A70 70 0 0 1 770 320"/>
+  <!-- Janelas -->
+  <path d="M180 90V100M300 90V100M180 95H300"/>
+  <path d="M560 90V100M700 90V100M560 95H700"/>
+  <path d="M1110 160V300M1100 160V300M1105 160V300"/>
+  <path d="M600 700V710M820 700V710M600 705H820"/>
+  <!-- Escada -->
+  <path d="M470 430H640V640H470ZM470 460H640M470 490H640M470 520H640M470 550H640M470 580H640M470 610H640M555 440V630"/>
+  <!-- Cotas -->
+  <path d="M90 50H1110M90 42V58M420 42V58M760 42V58M1110 42V58"/>
+  <path d="M50 90V710M42 90H58M42 400H58M42 710H58"/>
+  <!-- Pontos de luz no teto -->
+  <g stroke="#6f95bd">
+    <circle cx="260" cy="250" r="9"/><path d="M253.6 243.6l12.8 12.8M266.4 243.6l-12.8 12.8"/>
+    <circle cx="590" cy="230" r="9"/><path d="M583.6 223.6l12.8 12.8M596.6 223.6l-12.8 12.8"/>
+    <circle cx="930" cy="200" r="9"/><path d="M923.6 193.6l12.8 12.8M936.4 193.6l-12.8 12.8"/>
+    <circle cx="930" cy="540" r="9"/><path d="M923.6 533.6l12.8 12.8M936.4 533.6l-12.8 12.8"/>
+    <circle cx="260" cy="560" r="9"/><path d="M253.6 553.6l12.8 12.8M266.4 553.6l-12.8 12.8"/>
+  </g>
+  <!-- Circuitos tracejados ligando interruptores aos pontos -->
+  <g stroke-dasharray="6 7" stroke="#3e6690">
+    <path d="M350 322Q300 300 260 259"/>
+    <path d="M700 448Q820 520 921 540"/>
+    <path d="M840 258Q900 230 930 209"/>
+    <path d="M268 488Q262 530 260 551"/>
+    <path d="M590 239Q600 300 640 352"/>
+  </g>
+  <!-- Tomadas (semicírculo) e interruptores -->
+  <g stroke="#6f95bd">
+    <path d="M140 400a10 10 0 0 1 20 0"/><path d="M1060 360a10 10 0 0 1 20 0"/>
+    <path d="M700 690a10 10 0 0 1 20 0"/><path d="M200 690a10 10 0 0 1 20 0"/>
+    <circle cx="350" cy="322" r="4"/><circle cx="700" cy="448" r="4"/>
+    <circle cx="840" cy="258" r="4"/><circle cx="268" cy="488" r="4"/>
+  </g>
+</svg>
