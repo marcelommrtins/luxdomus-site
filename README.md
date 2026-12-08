@@ -50,6 +50,11 @@ Cada botão abre o WhatsApp com uma mensagem diferente, para saber de que parte 
   Se um dia entrar Google Analytics, pixel ou outro serviço externo, a política precisa liberar o domínio dele,
   e a página de privacidade precisa ser atualizada antes.
 
+## Ao mudar o CSS ou o JavaScript
+
+O `index.html`, a `politica-de-privacidade.html` e o `404.html` chamam `site.css?v=AAAAMMDD` e `site.js?v=AAAAMMDD`.
+Ao mudar um desses arquivos, troque o número pela data do dia, para ninguém ver a página nova com o estilo antigo guardado no navegador.
+
 ## Cores da marca (assets/css/site.css)
 
 - Marinho: `#001425` (fundo), `#0b2540` (painéis)
