@@ -22,13 +22,13 @@
   <meta property="og:image" content="https://www.luxdomus.com.br/assets/img/og-luxdomus.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="LuxDomus — Tecnologia para cada obra">
+  <meta property="og:image:alt" content="LuxDomus: tecnologia para cada obra">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="preload" href="assets/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/mulish-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="assets/img/obras/fachada-noite-1280.webp" imagesrcset="assets/img/obras/fachada-noite-800.webp 800w, assets/img/obras/fachada-noite-1280.webp 1280w" imagesizes="(max-width: 960px) 100vw, 56vw" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261208">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261208-2">
 
   <script type="application/ld+json">
   {
@@ -80,14 +80,6 @@
     <symbol id="i-badge" viewBox="0 0 24 24"><circle cx="12" cy="9" r="5.6"/><path d="M8.7 13.6 7.2 21l4.8-2.6 4.8 2.6-1.5-7.4"/><path d="m9.7 9 1.6 1.6 3-3.1"/></symbol>
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="15" rx="2"/><path d="M8 3.5v4M16 3.5v4M3.5 10h17"/><path d="m9.2 15 1.9 1.9 3.6-3.8"/></symbol>
     <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 17.5h6M9.8 20.5h4.4"/><path d="M12 3.5a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-.7c0-.8.4-1.5 1-2A6 6 0 0 0 12 3.5Z"/></symbol>
-    <symbol id="i-thermo" viewBox="0 0 24 24"><path d="M10 14.3V5a2 2 0 0 1 4 0v9.3a4 4 0 1 1-4 0Z"/><path d="M12 9v7"/></symbol>
-    <symbol id="i-curtain" viewBox="0 0 24 24"><path d="M3.5 4h17"/><path d="M6 4c0 6.2-.8 10.6-2 16h5.6c.5-3.3 1.4-6.6 2.4-9.6"/><path d="M18 4c0 6.2.8 10.6 2 16h-5.6c-.5-3.3-1.4-6.6-2.4-9.6"/></symbol>
-    <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7.5 18.5h9.2a4 4 0 0 0 .4-8 5.5 5.5 0 0 0-10.6 1.4A3.3 3.3 0 0 0 7.5 18.5Z"/></symbol>
-    <symbol id="i-in" viewBox="0 0 24 24"><path d="M14 4h4.5A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5H14"/><path d="M4 12h11M11 8l4 4-4 4"/></symbol>
-    <symbol id="i-film" viewBox="0 0 24 24"><rect x="3.5" y="9.5" width="17" height="11" rx="1.5"/><path d="m3.6 9.4 1.2-4.6 15.4-1-1.1 4.6"/><path d="m9.4 4.4-1.5 5M14.6 4.1l-1.5 5.2"/></symbol>
-    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18.5V6.5"/><path d="M3 14.5h18v4"/><path d="M21 14.5V12a2.5 2.5 0 0 0-2.5-2.5H11v5"/><circle cx="6.8" cy="11.2" r="1.8"/></symbol>
-    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.6A7.8 7.8 0 1 1 9.4 4.5a6.3 6.3 0 0 0 10.1 10.1Z"/></symbol>
-    <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4H5.5A1.5 1.5 0 0 0 4 5.5v13A1.5 1.5 0 0 0 5.5 20H10"/><path d="M9 12h11M16 8l4 4-4 4"/></symbol>
     <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 2h-15l1.5-2Z"/><path d="M10 20.5a2 2 0 0 0 4 0"/></symbol>
     <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
@@ -143,12 +135,13 @@
 
     <!-- ============ Abertura ============ -->
     <section class="hero" id="inicio" aria-labelledby="titulo-inicio">
-      <div class="hero-media">
+      <figure class="hero-media">
         <img src="assets/img/obras/fachada-noite-1280.webp"
              srcset="assets/img/obras/fachada-noite-800.webp 800w, assets/img/obras/fachada-noite-1280.webp 1280w"
              sizes="(max-width: 960px) 100vw, 56vw" width="1280" height="1120" fetchpriority="high"
-             alt="Fachada de residência à noite com iluminação externa">
-      </div>
+             alt="Fachada de residência à noite com iluminação externa, obra da LuxDomus">
+        <figcaption class="hero-caption">Obra LuxDomus</figcaption>
+      </figure>
       <picture>
         <source type="image/webp" srcset="assets/img/logo/ld-dourado-120.webp 120w, assets/img/logo/ld-dourado-246.webp 246w" sizes="50px">
         <img class="hero-ld" src="assets/img/logo/ld-dourado.png" alt="" width="246" height="274">
@@ -167,7 +160,7 @@
               <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>
             </a>
           </div>
-          <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Visita técnica sem custo para orçamento</p>
+          <p class="hero-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Visita técnica sem custo e proposta em até 5 dias úteis</p>
         </div>
       </div>
 
@@ -194,12 +187,12 @@
           <div><strong>Parceiro credenciado Intelbras</strong><span>Equipamentos de segurança e redes</span></div>
         </div>
         <div class="trust-item reveal">
-          <svg class="icon" aria-hidden="true"><use href="#i-team"/></svg>
-          <div><strong>Uma equipe do início ao fim</strong><span>Projeto, execução e suporte</span></div>
+          <svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>
+          <div><strong>1 ano de garantia</strong><span>Nos serviços executados pela LuxDomus</span></div>
         </div>
         <div class="trust-item reveal">
           <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
-          <div><strong>Atendimento em todo o estado</strong><span>Com foco na Serra e no Litoral de SC</span></div>
+          <div><strong>Atendimento em toda SC</strong><span>Com foco na Serra e no Litoral</span></div>
         </div>
       </div>
     </section>
@@ -411,7 +404,7 @@
             <p class="kicker">Para cada obra</p>
             <h2 class="section-title" id="titulo-obras">Da casa ao <em class="gold">edifício.</em></h2>
           </div>
-          <p>O mesmo cuidado em obras de tamanhos e rotinas diferentes, do apartamento ao empreendimento inteiro.</p>
+          <p>Do apartamento ao empreendimento inteiro, o projeto parte de como cada espaço vai ser usado.</p>
         </div>
         <div class="segments-grid">
           <article class="segment reveal">
@@ -541,16 +534,18 @@
             <span class="step-num">02</span>
             <h3>Projeto e proposta</h3>
             <p>Você recebe uma proposta clara, com escopo, equipamentos e investimento.</p>
+            <em class="badge">Em até 5 dias úteis</em>
           </li>
           <li class="step reveal">
             <span class="step-num">03</span>
             <h3>Execução</h3>
-            <p>Equipe própria, obra organizada e cada etapa testada antes de seguir.</p>
+            <p>Equipe própria na obra, com cada etapa testada antes de passar para a próxima.</p>
           </li>
           <li class="step reveal">
             <span class="step-num">04</span>
             <h3>Entrega e suporte</h3>
             <p>Tudo configurado e explicado, com suporte pelo app LD Assist.</p>
+            <em class="badge">1 ano de garantia</em>
           </li>
         </ol>
       </div>
@@ -578,7 +573,11 @@
           </details>
           <details>
             <summary>Como funcionam o orçamento e o pagamento?<span class="faq-icon" aria-hidden="true"></span></summary>
-            <div class="faq-answer"><p>Depois da visita técnica, você recebe uma proposta com escopo, equipamentos e investimento. As formas de pagamento dependem do valor e das condições de cada contrato.</p></div>
+            <div class="faq-answer"><p>Depois da visita técnica, você recebe em até 5 dias úteis uma proposta com escopo, equipamentos e investimento. As formas de pagamento dependem do valor e das condições de cada contrato.</p></div>
+          </details>
+          <details>
+            <summary>Os serviços têm garantia?<span class="faq-icon" aria-hidden="true"></span></summary>
+            <div class="faq-answer"><p>Sim. Os serviços executados pela LuxDomus têm 1 ano de garantia.</p></div>
           </details>
           <details>
             <summary>Em que fase da obra devo chamar a LuxDomus?<span class="faq-icon" aria-hidden="true"></span></summary>
@@ -618,7 +617,7 @@
         <div class="contact-intro reveal">
           <p class="kicker">Contato</p>
           <h2 class="section-title" id="titulo-contato">Vamos conversar sobre <em class="gold">a sua obra?</em></h2>
-          <p class="lead">Conte o que você está construindo ou reformando. A gente agenda a visita técnica, sem custo para orçamento, e prepara a proposta.</p>
+          <p class="lead">Conte o que você está construindo ou reformando. A gente agenda a visita técnica, sem custo para orçamento, e manda a proposta em até 5 dias úteis.</p>
           <ul class="contact-points">
             <li><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg>Segunda a sexta, em horário comercial</li>
             <li><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Todo o estado de SC, com foco na Serra e no Litoral</li>
@@ -732,6 +731,7 @@
         <span>Segunda a sexta, em horário comercial</span>
         <span>Todo o estado de SC, com foco na Serra e no Litoral</span>
         <span>Visita técnica sem custo para orçamento</span>
+        <span>1 ano de garantia nos serviços</span>
       </div>
     </div>
     <div class="container footer-bottom">
@@ -750,6 +750,6 @@
     </a>
   </aside>
 
-  <script src="assets/js/site.js?v=20261208" defer></script>
+  <script src="assets/js/site.js?v=20261208-2" defer></script>
 </body>
 </html>
